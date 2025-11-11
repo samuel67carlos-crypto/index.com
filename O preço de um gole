@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>O Preço de Uma Dose</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      background-color: #111;
+      color: #eee;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(90deg, #600 0%, #900 100%);
+      padding: 40px 20px;
+      text-align: center;
+      color: #fff;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      background: #1a1a1a;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(255,0,0,0.3);
+    }
+
+    h2 {
+      color: #ff4444;
+      border-left: 4px solid #ff4444;
+      padding-left: 10px;
+    }
+
+    p, li {
+      color: #ccc;
+      font-size: 1.05em;
+    }
+
+    ul {
+      list-style-type: square;
+    }
+
+    .image {
+      margin: 20px 0;
+      text-align: center;
+    }
+
+    .image img {
+      width: 100%;
+      border-radius: 6px;
+      box-shadow: 0 0 10px rgba(255,0,0,0.5);
+    }
+
+    .testimonial {
+      background: #222;
+      border-left: 5px solid #ff4444;
+      padding: 15px;
+      margin: 20px 0;
+      font-style: italic;
+    }
+
+    .video-section {
+      margin-top: 40px;
+      text-align: center;
+    }
+
+    .video-section iframe {
+      width: 100%;
+      max-width: 720px;
+      height: 400px;
+      border: none;
+      border-radius: 6px;
+      box-shadow: 0 0 10px rgba(255,0,0,0.6);
+    }
+
+    .caption {
+      color: #ff4444;
+      font-size: 1.3em;
+      margin-top: 15px;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+
+    footer {
+      text-align: center;
+      margin: 50px 0 20px;
+      color: #777;
+      font-size: 0.9em;
+    }
+
+    a {
+      color: #ff4444;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>O Preço de Uma Dose</h1>
+    <p>Uma campanha de alerta para pais e famílias</p>
+  </header>
+
+  <div class="container">
+
+    <h2>Quando a diversão vira destruição</h2>
+    <p>O álcool é uma das drogas mais socialmente aceitas, mas também uma das que mais destroem famílias. O que começa como um brinde pode terminar em tragédia. Pais, filhos, cônjuges — ninguém sai ileso.</p>
+
+    <div class="image">
+      <img src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=1000&q=80" alt="Garrafa quebrada simbolizando destruição">
+    </div>
+
+    <h2>Depoimentos que doem</h2>
+
+    <div class="testimonial">
+      <strong>“Meu filho dizia que controlava...”</strong><br>
+      Um dia ele saiu dirigindo depois de um churrasco. Três horas depois, um policial bateu na minha porta. Desde então, cada copo que vejo me lembra o som daquela campainha.
+    </div>
+
+    <div class="testimonial">
+      <strong>“Meu marido bebia só nos fins de semana.”</strong><br>
+      Aos poucos, o fim de semana virou todos os dias. Eu e meus filhos vivíamos com medo. Ele não batia — mas as palavras doíam mais que qualquer tapa.
+    </div>
+
+    <div class="testimonial">
+      <strong>“Achei que era só fase de adolescente.”</strong><br>
+      Hoje minha filha faz tratamento para depressão e alcoolismo. Eu me culpo por não ter percebido antes que o “só mais um gole” estava virando o centro da vida dela.
+    </div>
+
+    <div class="image">
+      <img src="https://images.unsplash.com/photo-1515168833906-d2a3b82b302a?auto=format&fit=crop&w=1000&q=80" alt="Família separada pela dependência">
+    </div>
+
+    <h2>Consequências reais</h2>
+    <ul>
+      <li>Acidentes de trânsito e mortes evitáveis.</li>
+      <li>Violência doméstica e desestruturação familiar.</li>
+      <li>Problemas psicológicos em filhos que crescem vendo o álcool como “normal”.</li>
+      <li>Doenças crônicas e perda da saúde física e mental.</li>
+    </ul>
+
+    <div class="video-section">
+      <h2>Assista e reflita</h2>
+      <iframe src="https://www.youtube.com/embed/dV3g0tKFV_s" 
+        title="Campanha contra o alcoolismo - Consequências Reais" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+      </iframe>
+      <div class="caption">Você acha que isso é brincadeira? Uma dose a mais não dá nada?</div>
+    </div>
+
+    <h2>Procure ajuda</h2>
+    <p>Se você ou alguém que você ama está enfrentando o alcoolismo, não espere. O primeiro passo é pedir ajuda:</p>
+    <ul>
+      <li><a href="https://www.gov.br/saude/pt-br/composicao/saps/saude-mental-e-aten-atencao-psicossocial/caps" target="_blank">CAPS - Centros de Atenção Psicossocial</a></li>
+      <li><a href="https://cvv.org.br" target="_blank">CVV - Centro de Valorização da Vida (188)</a></li>
+      <li>Busque grupos de apoio como Alcoólicos Anônimos (AA).</li>
+    </ul>
+  </div>
+
+  <footer>
+    © 2025 - Campanha de Conscientização "O Preço de Uma Dose"  
+  </footer>
+</body>
+</html>
